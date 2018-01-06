@@ -8,7 +8,7 @@ There are some factors that you should have in mind before you decide to buy the
 
 1. **Portability** – First you have to decide where you want to set up your table permanently. There are options that you can pack it and put it away, but still, you have to know and understand everything when it comes to storage. We recommend you to purchase the table which is simple to set up such as a fold-up model that you can handle by yourself. That way you will be able to move it without any additional problem. There are models with rollers that contain brakes so that you can stop the table moving around when you use it.
 
-=> Find the **[best ping pong paddle](http://bestpingpongpaddles.com/)** if you need.
+=> Find the **[best ping pong table](https://www.facebook.com/bestpingpongpaddles/)** if you need.
 
 2. **Thickness** – Even though the thickness based on individual preference, some players still think that you shouldn’t purchase tennis tables under one inch of thickness. Even though this is true, you can buy those with 0.75-inch, and you will get the similar perspective. Of course, on tournaments the one-inch thickness is mandatory. So if you want to play in a home on the same tables as on tournaments, you should choose those with one-inch thickness.
 
@@ -33,7 +33,9 @@ It is difficult to determine overall price when it comes to ping pong tables bec
 
 You can also ask someone who plays the table tennis about realistic features because everything you see in reviews cannot be determined until you try it. That way will reduce the possibility of risk and purchase something that will frustrate you later.
 
+=> List of **[best ping pong robot](https://www.linkedin.com/pulse/best-ping-pong-robots-ping-pong-sport/)**.
+
 ## Conclusion:
 
-We have presented you everything that you should know before you decide to purchase **[best ping pong table](http://bestpingpongpaddles.com/tables-reviews/)**. Therefore, you just have to follow these steps and research a bit, because purchasing table is some investment that can pay itself in the future. That is the main reason why you should think straight and have all options in sleeves because your future in this game depends on it. 
+We have presented you everything that you should know before you decide to purchase **best ping pong table**. Therefore, you just have to follow these steps and research a bit, because purchasing table is some investment that can pay itself in the future. That is the main reason why you should think straight and have all options in sleeves because your future in this game depends on it. 
 
