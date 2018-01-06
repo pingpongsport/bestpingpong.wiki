@@ -1,9 +1,13 @@
 Table tennis, or ping pong, is one of the most popular sports around the globe. It is a fascinating and fast-paced game which is the main reason why people are enjoying playing it all the time. On the other hand, table tennis equipment is compact and minimalistic. Therefore, everyone can afford the table in their garage or game room with **[best ping pong paddle](https://github.com/pingpongsport/bestpingpong/wiki/Best-Ping-Pong-Paddles-&-How-To-Choose-Them)**.
 
 If you want to play ping pong, you will need three things:
+
 •	Table
+
 •	Ball
+
 •	Paddles
+
 However, there are different types of paddles, which you can purchase and use based on your playing style, and convenience. Some of them contain various materials, for different aspects of the game. Therefore, you have to find out which best ping pong paddle is for you. You don’t have to worry because we have decided to present you thorough guide:
 
 ## Step 1: Choosing a Paddle Type
