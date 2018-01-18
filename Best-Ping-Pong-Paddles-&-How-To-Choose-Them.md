@@ -28,7 +28,7 @@ When you think that you have improved and you want to purchase first professiona
 
 If you want to increase the control, we recommend you to use the rubberized paddle. Therefore, most ping pong paddles have a sheet of rubber which is the central part of the flat surface. That will add traction to the face and provide you more control over the ball. In case that you have a playing style that involves lots of spins to switch up the direction and speed of the ball, you should find a paddle with grippy rubber.
 
-However, when you want to find the **[best ping pong paddle](https://www.quora.com/profile/Sportzones/Sport/best-ping-pong-paddle)** with the different possibility to handle the ball, you can choose those with waffling, dimples or pimples. If you are a more defensive player, you should find textured paddle because it will help you a lot. But don’t purchase deep textures in case that you love using spin techniques.
+However, when you want to find the **[best ping pong paddle](https://www.quora.com/profile/Sportzones/Sport/Best-Ping-Pong-Paddles-In-The-World-How-To-Choose-Them-1)** with the different possibility to handle the ball, you can choose those with waffling, dimples or pimples. If you are a more defensive player, you should find textured paddle because it will help you a lot. But don’t purchase deep textures in case that you love using spin techniques.
 
 After you purchase rubber paddle, you should have in mind that after a while rubber will start to wear off. As soon as this happens, you should replace sponge and rubber or purchase new paddle. When rubber wears out, you will lose lots of grips, and that will compromise you’re playing.
 
